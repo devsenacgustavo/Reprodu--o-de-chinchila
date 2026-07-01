@@ -1,0 +1,97 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4efe4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #2f3338;
+}
+
+/* Área principal */
+.page {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* Cartão */
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #2b2f34;
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #666;
+}
+
+/* Espaçamento do formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Campos */
+.field {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+/* Entradas */
+input {
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #c8c1b5;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #faf7f2;
+}
+
+/* Botão */
+.btn {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #73604b;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #5e4d3c;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 25px;
+  background: #f8f3eb;
+  border: 1px solid #ddd3c5;
+  border-radius: 10px;
+  padding: 18px;
+  white-space: pre-line;
+  line-height: 1.7;
+}
